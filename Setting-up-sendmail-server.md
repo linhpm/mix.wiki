@@ -21,3 +21,5 @@ or https://docs-old.fedoraproject.org/en-US/Fedora/15/html/Deployment_Guide/s2-e
 # Duplicate domain name in DNS query  
 https://unix.stackexchange.com/questions/422559/duplicate-domain-name-in-dns-query 
 vi man resolv.conf 
+
+https://tools.ietf.org/html/rfc822#section-6.1
