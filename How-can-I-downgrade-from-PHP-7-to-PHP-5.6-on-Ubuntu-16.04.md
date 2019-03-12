@@ -1,10 +1,26 @@
-From php5.6 to php7.0:
+* Interactive switching mode
+sudo update-alternatives --config php
 
-* Apache:
+* Manual Switching
+** From PHP 5.6 => PHP 7.1
+Default PHP 5.6 is set on your system and you need to switch to PHP 7.1.
 
-sudo a2dismod php5.6 ; sudo a2enmod php7.0 ; sudo service apache2 restart
-* CLI:
+Apache:
 
-sudo update-alternatives --set php /usr/bin/php7.0
-* Reference 
-https://askubuntu.com/questions/761713/how-can-i-downgrade-from-php-7-to-php-5-6-on-ubuntu-16-04 
+$ sudo a2dismod php5.6
+$ sudo a2enmod php7.1
+$ sudo service apache2 restart
+Command Line:
+
+$ sudo update-alternatives --set php /usr/bin/php7.1
+** From PHP 7.1 => PHP 5.6
+Default PHP 7.1 is set on your system and you need to switch to PHP 5.6.
+
+Apache:
+
+$ sudo a2dismod php7.1
+$ sudo a2enmod php5.6
+$ sudo service apache2 restart
+Command Line:
+
+$ sudo update-alternatives --set php /usr/bin/php5.6
